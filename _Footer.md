@@ -1,1 +1,1 @@
-This project is created and owned by Russell Park McCullough//2018
+This project was created by Russell Park McCullough//2018
